@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data & Models (large files)
+data/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+*.h5
+*.bin
+
+# Large lock files
+trackstudio/uv.lock
+
+# Test videos (too large for git)
+trackstudio/tests/videos/
+
+# Logs
+*.log
+logs/
+
+# TrackStudio generated
+trackstudio/calibration_data.json
+trackstudio/uv.lock
+
+# Egg info
+trackstudio/trackstudio.egg-info/
